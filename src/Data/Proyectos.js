@@ -1,17 +1,85 @@
-const Proyectos = {
-    titulo: "Mis proyectos",
-    subTitulo: "Estos son algunos de los proyectos en los que e participado",
-    proyectos: [
-        {
-            id: 1,
-            nombre: "Proyecto 1",
-            descripcion: "Descripción del proyecto 1",
-            imagen: "ruta/a/la/imagen1.jpg"
-        },
-        {
-            id: 2,
-            nombre: "Proyecto 2",
-            descripcion: "Descripción del proyecto 2",
-            imagen: "ruta/a/la/imagen2.jpg"
-        },]
+const Proyectos = [
+    {
+        type: "text",
+        text: [
+            {
+                content: "Proyectos",
+                variant: "h2",
+                className: "text-xl font-bold",
+            },
+        ]
+    },{
+        type: "cards",
+        cards: [
+            {
+                card:[
+                    {
+                        type: "image",
+                        src: "./img/proyecto1.png",
+                        alt: "Proyecto 1",
+                        className: "w-full h-48 object-cover",
+                    },
+                    {
+                        type: "text",
+                        content: "Oculus Administrator",
+                        variant: "h3",
+                        className: "text-lg font-bold mb-2",
+                    },
+                    {
+                        type: "text",
+                        content: "Sistema de gestion de ventas e inventario para ópticas",
+                        variant: "p",
+                        className: "text-lg font-bold mb-2",
+                    },
+                ],
+            },
+            {
+                card:[
+                    {
+                        type: "image",
+                        src: "./img/proyecto2.png",
+                        alt: "Proyecto 2",
+                        className: "w-full h-48 object-cover",
+                    },
+                    {
+                        type: "text",
+                        content: "Etiquetaneitor Z",
+                        variant: "h3",
+                        className: "text-lg font-bold mb-2",
+                    },
+                    {
+                        type: "text",
+                        content: "Sistema de impresión de etiquetas que combina SAP con Django",
+                        variant: "p",
+                        className: "text-lg font-bold mb-2",
+                    },
+                ],
+            },
+            {
+                card:[
+                    {
+                        type: "image",
+                        src: "./img/proyecto2.png",
+                        alt: "Proyecto 2",
+                        className: "w-full h-48 object-cover",
+                    },
+                    {
+                        type: "text",
+                        content: "Chunchunmaru",
+                        variant: "h3",
+                        className: "text-lg font-bold mb-2",
+                    },
+                    {
+                        type: "text",
+                        content: "Sistema de cartelería digital usando una página PHP y Raspberry Pi",
+                        variant: "p",
+                        className: "text-lg font-bold mb-2",
+                    },
+                ],
+            },
+            
+        ]
     }
+];
+
+export default Proyectos;

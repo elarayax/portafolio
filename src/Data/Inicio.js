@@ -11,10 +11,11 @@ const Inicio = [
             {
                 content: "Hola, soy Byron Aros",
                 variant: "h1",
-                className: "mb-8",
+                className: "text-2xl font-bold mb-8",
             },{
                 content: "Ingeniero en informática, desarrollador Full Stack, apacionado por la tecnología y ahora Docente en Duoc UC",
                 variant: "h2",
+                className: "mb-4 text-lg",
             },
             {
                 content: "Este es un pequeño vistaso a las cosas que e hecho a lo largo de mi carrera",
