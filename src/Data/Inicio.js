@@ -13,7 +13,7 @@ const Inicio = [
                 variant: "h1",
                 className: "text-2xl font-bold mb-8",
             },{
-                content: "Ingeniero en informática, desarrollador Full Stack, apacionado por la tecnología y ahora Docente en Duoc UC",
+                content: "Ingeniero en informática, desarrollador Full Stack, apasionado por la tecnología y ahora Docente en Duoc UC",
                 variant: "h2",
                 className: "mb-4 text-lg",
             },

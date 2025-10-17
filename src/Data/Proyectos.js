@@ -5,7 +5,7 @@ const Proyectos = [
             {
                 content: "Proyectos",
                 variant: "h2",
-                className: "text-xl font-bold",
+                className: "text-2xl font-bold mb-4",
             },
         ]
     },{
@@ -21,7 +21,7 @@ const Proyectos = [
                     },
                     {
                         type: "text",
-                        content: "Oculus Administrator",
+                           content: "Oculus Administrator",
                         variant: "h3",
                         className: "text-lg font-bold mb-2",
                     },

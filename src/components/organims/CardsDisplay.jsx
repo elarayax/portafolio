@@ -2,26 +2,46 @@ import React from "react";
 import DynamicTexts from "../molecules/DynamicTexts";
 import Image from "../atoms/Image";
 
-function CardsDisplay({ content = [], className = "p-4" }) {
+function CardsDisplay({ content = [], className = "p-4", isCardList = false }) {
   return (
     <div className={className}>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div
+        className={
+          isCardList
+            ? "flex flex-col gap-6"
+            : "grid grid-cols-1 md:grid-cols-3 gap-4"
+        }
+      >
         {content.map((item, index) => (
-          <div key={index} className="border p-4 rounded-lg shadow-md">
-            {item.card.map((element) => {
-              if (element.type === "text") {
-                return (
-                  <DynamicTexts
-                    Texts={[element]}
-                  />
-                );
-              }
+          <div
+            key={index}
+            className={
+              isCardList
+                ? "flex flex-row items-start border p-4 rounded-lg shadow-md"
+                : "border p-4 rounded-lg shadow-md"
+            }
+          >
+            {item.card.map((element, idx) => {
               if (element.type === "image") {
                 return (
                   <img
+                    key={idx}
                     src={element.src}
                     alt={element.alt}
-                    className={element.className}
+                    className={
+                      isCardList
+                        ? "w-24 h-24 object-contain mr-4"
+                        : element.className 
+                    }
+                  />
+                );
+              }
+              if (element.type === "text") {
+                return (
+                  <DynamicTexts
+                    key={idx}
+                    Texts={[element]}
+                    className={isCardList ? "flex-1" : ""}
                   />
                 );
               }
