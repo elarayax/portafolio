@@ -79,7 +79,16 @@ const Proyectos = [
             },
             
         ]
-    }
+    },{
+        type: "text",
+        text: [
+            {
+                content: "Estos son solo algunos, muchos no se donde están o no puedo mostrarlos por temas de confidencialidad, pero en mi github hay más , por si quieres revisar",
+                variant: "p",
+                className: "mt-4",
+            },
+        ]
+    },
 ];
 
 export default Proyectos;
