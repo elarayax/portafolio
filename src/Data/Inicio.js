@@ -23,21 +23,6 @@ const Inicio = [
                 content: "desde que estudiaba hasta hoy que soy docente"
             }
         ]
-    },
-    {
-        type: "links",
-        links: [
-            {
-                href: "https://www.linkedin.com/in/byron-aros-rosaraya/",
-                label: "LinkedIn",
-                className: "text-blue-600 hover:underline mr-4"
-            },
-            {
-                href: "",
-                label: "GitHub",
-                className: "text-gray-800 hover:underline"
-            }
-        ]
     }
 ];
 
