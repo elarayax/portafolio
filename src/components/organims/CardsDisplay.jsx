@@ -8,7 +8,7 @@ function CardsDisplay({ content = [], className = "p-4", isCardList = false }) {
       <div
         className={
           isCardList
-            ? "flex flex-col gap-6"
+            ? "flex flex-col gap-6 max-w-6xl mx-auto"
             : "grid grid-cols-1 md:grid-cols-3 gap-4"
         }
       >
@@ -17,7 +17,7 @@ function CardsDisplay({ content = [], className = "p-4", isCardList = false }) {
             key={index}
             className={
               isCardList
-                ? "flex flex-row items-start border p-4 rounded-lg shadow-md"
+                ? "flex flex-col sm:flex-row items-start border p-4 rounded-lg shadow-md"
                 : "border p-4 rounded-lg shadow-md"
             }
           >
@@ -30,8 +30,8 @@ function CardsDisplay({ content = [], className = "p-4", isCardList = false }) {
                     alt={element.alt}
                     className={
                       isCardList
-                        ? "w-24 h-24 object-contain mr-4"
-                        : element.className 
+                        ? "w-24 h-24 object-contain sm:mr-4 mb-4 sm:mb-0"
+                        : element.className
                     }
                   />
                 );
